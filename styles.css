@@ -1,0 +1,129 @@
+:root {
+  --primary: #007bff;
+  --secondary: #6c757d;
+  --success: #28a745;
+  --warning: #ffc107;
+  --danger: #dc3545;
+  --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  background: var(--bg-gradient);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1 {
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  margin-bottom: 1rem;
+  font-weight: 300;
+}
+
+p.text-muted {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.input-group {
+  box-shadow: var(--shadow);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#cityInput {
+  border: none;
+  padding: 0.75rem 1rem;
+  font-size: 1.1rem;
+  background: white;
+  transition: box-shadow 0.3s ease;
+}
+
+#cityInput:focus {
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+  outline: none;
+}
+
+#searchBtn {
+  background: var(--primary);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#searchBtn:hover {
+  background: #0056b3;
+  transform: translateY(-1px);
+}
+
+#searchBtn:active {
+  transform: translateY(0);
+}
+
+.alert {
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  border: none;
+  font-weight: 500;
+}
+
+#weatherCards .card {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#weatherCards .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-body {
+  padding: 2rem;
+}
+
+.card-title {
+  color: var(--primary);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.list-group-item {
+  background: transparent;
+  border: none;
+  padding: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.list-group-item strong {
+  color: var(--secondary);
+}
+
+.alert-light {
+  background: rgba(255, 255, 255, 0.8);
+  color: var(--secondary);
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem 0.5rem;
+  }
+
+  .card-body {
+    padding: 1.5rem;
+  }
+}
